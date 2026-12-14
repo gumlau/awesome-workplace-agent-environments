@@ -9,7 +9,7 @@
 [![站点](https://img.shields.io/badge/website-gumlau.github.io-0a7ea4)](https://gumlau.github.io/awesome-workplace-agent-environments/README.zh-CN.html)
 
 <!-- BEGIN:stats -->
-[![环境](https://img.shields.io/badge/%E7%8E%AF%E5%A2%83-20-1f6feb)](#environments)
+[![环境](https://img.shields.io/badge/%E7%8E%AF%E5%A2%83-21-1f6feb)](#environments)
 [![生成与训练](https://img.shields.io/badge/%E7%94%9F%E6%88%90%E4%B8%8E%E8%AE%AD%E7%BB%83-15-8250df)](#training)
 [![数据集](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E9%9B%86-9-1a7f37)](#datasets)
 [![供给方](https://img.shields.io/badge/%E4%BE%9B%E7%BB%99%E6%96%B9-5-9a6700)](#providers)
@@ -65,6 +65,7 @@
 | **DRBench**<br>ServiceNow · 2025-09<br>[![代码](https://img.shields.io/badge/stars-44-007ec6?logo=github&logoColor=white)](https://github.com/ServiceNow/drbench) [![论文](https://img.shields.io/badge/arXiv-2510.00172-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2510.00172) [![数据](https://img.shields.io/badge/data-Hugging%20Face-ffd21e?logo=huggingface&logoColor=white)](https://huggingface.co/datasets/ServiceNow/drbench) | 🏢 企业软件 | 聊天、文档、邮件、网盘、公开网页 | Apache-2.0 |
 | **Corecraft**<br>Surge AI · 2026-02<br>[![论文](https://img.shields.io/badge/arXiv-2602.16179-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2602.16179) | 🏢 企业软件 | 客服组织：订单、工单、知识库等 | 商业环境；未公开发布 |
 | **τ²-Bench**<br>Sierra<br>[![代码](https://img.shields.io/badge/stars-2.2k-007ec6?logo=github&logoColor=white)](https://github.com/sierra-research/tau2-bench) | 🏢 企业软件 | 客服对话加工具调用 | MIT；多篇训练论文用它做外部评测 |
+| **Workgrade**<br>Utlyze<br>[![代码](https://img.shields.io/badge/stars-0-007ec6?logo=github&logoColor=white)](https://github.com/WorkgradeAI/workgrade-benchmarks) [![数据](https://img.shields.io/badge/data-Hugging%20Face-ffd21e?logo=huggingface&logoColor=white)](https://huggingface.co/datasets/Cryptojim/workgrade) | 🏢 企业软件 | 施工变更、发票审批、住客请求与运营交接 | 代码采用 MIT 许可，公开案例采用 CC BY 4.0 许可。按完整评分标准打分还需另行评审。 |
 | **AppWorld**<br>Stony Brook · 2024-07<br>[![代码](https://img.shields.io/badge/stars-529-007ec6?logo=github&logoColor=white)](https://github.com/StonyBrookNLP/appworld) [![论文](https://img.shields.io/badge/arXiv-2407.18901-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.18901) | 🖥️ 个人与桌面 | 购物、音乐、支付、笔记、消息等 9 个 | Apache-2.0；提供 MCP 服务端与数据生成指南 |
 | **MyPCBench**<br>CMU · 2026-06<br>[![代码](https://img.shields.io/badge/stars-9-007ec6?logo=github&logoColor=white)](https://github.com/ljang0/MyPCBench) [![论文](https://img.shields.io/badge/arXiv-2606.16748-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.16748) [![数据](https://img.shields.io/badge/data-Hugging%20Face-ffd21e?logo=huggingface&logoColor=white)](https://huggingface.co/datasets/ljang0/mypcbench-qemu-baseline) | 🖥️ 个人与桌面 | 邮件、聊天、日历、银行、购物、打车等 17 个网站加桌面 | MIT；数据修改能力尚未验证 |
 | **Workspace-Bench**<br>2026-05<br>[![代码](https://img.shields.io/badge/stars-78-007ec6?logo=github&logoColor=white)](https://github.com/OpenDataBox/Workspace-Bench) [![论文](https://img.shields.io/badge/arXiv-2605.03596-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.03596) [![数据](https://img.shields.io/badge/data-Hugging%20Face-ffd21e?logo=huggingface&logoColor=white)](https://huggingface.co/Workspace-Bench) | 🖥️ 个人与桌面 | 文件系统，含邮件和会议纪要文件 | MIT；提供中文版本 |
@@ -95,6 +96,7 @@
 | **DRBench** | 100 个任务<br>合成管线加人工核对 | 洞察召回率、事实准确性与报告连贯性 | Docker 服务 |
 | **Corecraft** | 2,500 多个实体，23 个工具，1,150 个任务<br>合成，专家搭建 | LLM 按专家评分标准判，奖励是满足比例<br>约 30% | JSON 加 MCP |
 | **τ²-Bench** | — | — | — |
+| **Workgrade** | 4 套测试，公开 72 个案例<br>合成业务记录与多轮对话 | 按案例规则检查工具调用、最终状态与回答。越权操作可使该案例得零分。 | JSON 案例与可在本地运行的 JavaScript 评分程序 |
 | **AppWorld** | 457 个接口，750 个任务<br>全合成，约 100 个虚构用户 | 检查数据库状态 | SQLite，每应用一库 |
 | **MyPCBench** | 184 个任务<br>合成，全部按一个人设生成并互相关联 | 评分标准<br>55.4% | 整机镜像 |
 | **Workspace-Bench** | 388 个任务，20,476 个文件<br>任务场景来自字节内部**飞书**的 154 个真实工作流；文件是公开材料加合成 | Agent 评审逐条判 7,399 条评分标准<br>约 60%，人是 80.7% | 文件系统 |
