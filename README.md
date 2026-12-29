@@ -12,7 +12,7 @@
 [![environments](https://img.shields.io/badge/environments-20-1f6feb)](#environments)
 [![generation & training](https://img.shields.io/badge/generation%20%26%20training-15-8250df)](#training)
 [![datasets](https://img.shields.io/badge/datasets-9-1a7f37)](#datasets)
-[![providers](https://img.shields.io/badge/providers-5-9a6700)](#providers)
+[![providers](https://img.shields.io/badge/providers-6-9a6700)](#providers)
 [![papers](https://img.shields.io/badge/papers-41-b31b1b)](data/papers.bib)
 <!-- END:stats -->
 
@@ -20,7 +20,7 @@
 
 Explore agents that work across email, messaging, calendars, documents, and enterprise applications. This collection brings together task coverage, data provenance, evaluation methods, state backends, and release terms to support environment selection and post-training research.
 
-📅 **Research snapshot: 2026-10-08.** The collection currently includes 20 environments, 15 generation and training resources, 9 datasets, and 5 provider entries. Some resources appear in more than one category.
+📅 **Research snapshot: 2026-10-08.** The collection currently includes 20 environments, 15 generation and training resources, 9 datasets, and 6 provider entries. Some resources appear in more than one category.
 
 [🚀 Quick start](#quickstart) · [🌐 Environments](#environments) · [⚙️ Generation & training](#training) · [🗂️ Datasets](#datasets) · [🏭 Providers](#providers) · [🔗 Related collections](#related) · [🤝 Contributing](CONTRIBUTING.md)
 
@@ -195,6 +195,7 @@ These entries summarize public product descriptions and reporting. They are incl
 | **Surge AI** | EnterpriseBench RL environments, starting with Corecraft | Internal environment engineering; domain experts write tasks and rubrics | Paper and leaderboard public; environment not released<br>[Blog](https://www.surgehq.ai/blog/enterprisebench-corecraft) · [Paper](https://arxiv.org/abs/2602.16179) |
 | **智能知识 (Chinese brand name)** | Expert network, Xpert Studio production software, Terminal RL Data and MCP Data | Company reports a network of 50,000+ experts screened through AI interviews | Public product descriptions<br>[Media report (Chinese)](https://finance.sina.cn/stock/jdts/2026-08-16/detail-ininnkfv8014751.d.html) |
 | **Scale AI, Mercor, AfterQuery** | Media reports: RL environments in nearly half of Scale's new training projects; Mercor acquisition of Deeptune; digital workplace worlds from AfterQuery | — | [Media report (Chinese)](https://www.163.com/dy/article/L7JI5DP20511N33R.html) · [Techmeme](https://www.techmeme.com/260416/p46) |
+| **Creeks** | Expert data, RL environments and post-training for AI labs | — | —<br>[Website](https://creeks.ai) · [Post-training](https://creeks.ai/post-training.html) |
 <!-- END:vendors -->
 
 Provider profiles and industry analysis are available in the [survey (Chinese)](docs/survey.md) and the [Copula Lab](docs/vendors/copula-lab.md) / [UniPat AI](docs/vendors/unipat-ai.md) profiles (Chinese).
