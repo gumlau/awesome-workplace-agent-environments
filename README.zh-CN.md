@@ -12,7 +12,7 @@
 [![环境](https://img.shields.io/badge/%E7%8E%AF%E5%A2%83-20-1f6feb)](#environments)
 [![生成与训练](https://img.shields.io/badge/%E7%94%9F%E6%88%90%E4%B8%8E%E8%AE%AD%E7%BB%83-15-8250df)](#training)
 [![数据集](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E9%9B%86-9-1a7f37)](#datasets)
-[![供给方](https://img.shields.io/badge/%E4%BE%9B%E7%BB%99%E6%96%B9-5-9a6700)](#providers)
+[![供给方](https://img.shields.io/badge/%E4%BE%9B%E7%BB%99%E6%96%B9-6-9a6700)](#providers)
 [![论文](https://img.shields.io/badge/%E8%AE%BA%E6%96%87-41-b31b1b)](data/papers.bib)
 <!-- END:stats -->
 
@@ -20,7 +20,7 @@
 
 聚焦邮件、即时通讯、日历、文档与企业应用中的 Agent 任务，汇总任务范围、数据来源、评测方法、状态后端和开放条件，为环境选型与后训练研究提供参考。
 
-📅 **调研快照：2026-10-08。** 当前收录 20 个环境、15 项生成与训练资源、9 个数据集和 5 条供给方资料。部分资源在不同类别中重复出现。
+📅 **调研快照：2026-10-08。** 当前收录 20 个环境、15 项生成与训练资源、9 个数据集和 6 条供给方资料。部分资源在不同类别中重复出现。
 
 [🚀 快速导航](#quickstart) · [🌐 环境与评测](#environments) · [⚙️ 环境生成与训练](#training) · [🗂️ 数据集与隐私](#datasets) · [🏭 供给方](#providers) · [🔗 相关清单](#related) · [🤝 参与贡献](CONTRIBUTING.zh-CN.md)
 
@@ -195,6 +195,7 @@
 | **Surge AI** | EnterpriseBench 系列 RL 环境，第一个是 Corecraft | 自有团队搭环境，领域专家写任务和评分标准 | 论文与榜单公开；环境未发布<br>[博客](https://www.surgehq.ai/blog/enterprisebench-corecraft) · [论文](https://arxiv.org/abs/2602.16179) |
 | **智能知识** | 专家网络（一面千识）、数据生产软件（Xpert Studio）、RL 任务数据（Terminal RL Data、MCP Data） | 公司自述：连接 5 万多名领域专家，通过 AI 面试筛选 | 有公开的产品介绍<br>[硅星人报道](https://finance.sina.cn/stock/jdts/2026-08-16/detail-ininnkfv8014751.d.html) |
 | **Scale AI、Mercor、AfterQuery** | 据报道：Scale 近一半新训练项目涉及 RL 环境；Mercor 收购了环境搭建公司 Deeptune；AfterQuery 搭数字办公「世界」 | — | [硅星人报道](https://www.163.com/dy/article/L7JI5DP20511N33R.html) · [Techmeme 条目](https://www.techmeme.com/260416/p46) |
+| **Creeks** | 为 AI 实验室提供专家数据、RL 环境和后训练 | — | —<br>[官网](https://creeks.ai) · [后训练](https://creeks.ai/post-training.html) |
 <!-- END:vendors -->
 
 供给方背景与行业分析见[综述正文](docs/survey.md)，以及 [Copula Lab](docs/vendors/copula-lab.md)、[UniPat AI](docs/vendors/unipat-ai.md) 专题档案。
